@@ -115,18 +115,33 @@
   ],
   "redirects": [
     {
+      "source": "/bai",
+      "destination": "https://boundedagenticai.com/",
+      "permanent": true
+    },
+    {
+      "source": "/bai/",
+      "destination": "https://boundedagenticai.com/",
+      "permanent": true
+    },
+    {
+      "source": "/bai/index.html",
+      "destination": "https://boundedagenticai.com/",
+      "permanent": true
+    },
+    {
       "source": "/sentinel",
-      "destination": "https://martinez-applied-intelligence.morbiaus.chatgpt.site/",
+      "destination": "https://boundedagenticai.com/",
       "permanent": true
     },
     {
       "source": "/sentinel/",
-      "destination": "https://martinez-applied-intelligence.morbiaus.chatgpt.site/",
+      "destination": "https://boundedagenticai.com/",
       "permanent": true
     },
     {
       "source": "/sentinel/index.html",
-      "destination": "https://martinez-applied-intelligence.morbiaus.chatgpt.site/",
+      "destination": "https://boundedagenticai.com/",
       "permanent": true
     },
     {
@@ -141,12 +156,12 @@
     },
     {
       "source": "/sentinel/about.html",
-      "destination": "https://martinez-applied-intelligence.morbiaus.chatgpt.site/about.html",
+      "destination": "https://boundedagenticai.com/about.html",
       "permanent": true
     },
     {
       "source": "/sentinel/workbench.html",
-      "destination": "https://martinez-applied-intelligence.morbiaus.chatgpt.site/workbench.html",
+      "destination": "https://boundedagenticai.com/workbench.html",
       "permanent": true
     }
   ]
