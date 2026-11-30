@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/ai-agent-payment-approval",
+      "destination": "/ai-agent-payment-approval/index.html"
+    },
+    {
+      "source": "/ai-agent-payment-approval/",
+      "destination": "/ai-agent-payment-approval/index.html"
+    },
+    {
       "source": "/sentinel-case-study",
       "destination": "/sentinel-case-study/index.html"
     },
