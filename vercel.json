@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/insights/sentinel-quantum-preparation",
+      "destination": "/insights/sentinel-quantum-preparation/index.html"
+    },
+    {
+      "source": "/insights/sentinel-quantum-preparation/",
+      "destination": "/insights/sentinel-quantum-preparation/index.html"
+    },
+    {
       "source": "/ai-agent-payment-approval",
       "destination": "/ai-agent-payment-approval/index.html"
     },
