@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bitcoin’s Post-Quantum Preparation | Juan Martinez</title>
+  <meta name="description" content="What Bitcoin signatures protect, what developers are proposing, and what the evidence shows.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://www.juanmartinez.ai/insights/bitcoin-post-quantum-preparation">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Juan A. Martinez Diaz">
+  <meta property="og:title" content="Bitcoin’s Post-Quantum Preparation">
+  <meta property="og:description" content="What Bitcoin signatures protect, what developers are proposing, and what the evidence shows.">
+  <meta property="og:url" content="https://www.juanmartinez.ai/insights/bitcoin-post-quantum-preparation">
+  <meta property="og:image" content="https://www.juanmartinez.ai/insights/bitcoin-post-quantum-preparation/bitcoin-quantum.webp">
+  <meta property="og:image:width" content="1734">
+  <meta property="og:image:height" content="907">
+  <meta property="article:published_time" content="2026-12-06">
+  <meta property="article:author" content="Juan A. Martinez Diaz, MBA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bitcoin’s Post-Quantum Preparation">
+  <meta name="twitter:description" content="What Bitcoin signatures protect, what developers are proposing, and what the evidence shows.">
+  <meta name="twitter:image" content="https://www.juanmartinez.ai/insights/bitcoin-post-quantum-preparation/bitcoin-quantum.webp">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Bitcoin’s Post-Quantum Preparation", "description": "What Bitcoin signatures protect, what developers are proposing, and what the evidence shows.", "image": "https://www.juanmartinez.ai/insights/bitcoin-post-quantum-preparation/bitcoin-quantum.webp", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "mainEntityOfPage": "https://www.juanmartinez.ai/insights/bitcoin-post-quantum-preparation", "author": {"@type": "Person", "name": "Juan A. Martinez Diaz, MBA"}}</script>
+  <style>
+    :root{color-scheme:light;--ink:#202a34;--muted:#59636f;--gold:#b69a62;--paper:#faf9f6;--nav:#101b28}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:#1a557a;text-underline-offset:3px}a:hover{color:#112e43}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #b38e43;outline-offset:5px}.skip{position:absolute;left:20px;top:-100px;background:white;padding:12px;z-index:10}.skip:focus{top:10px}nav{background:var(--nav);padding:22px max(24px,calc((100vw - 1160px)/2));display:flex;justify-content:space-between;gap:20px;align-items:center}nav a{color:#f5f3ed;text-decoration:none;font-size:14px}nav a:hover{color:white}.brand{font-size:16px;font-weight:650;letter-spacing:.03em}.hero{background:var(--nav);color:#f4f5f7;padding:52px 24px 64px}.hero-inner{max-width:824px;margin:auto}.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#d1bb8d;margin:0 0 22px}h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(38px,5.4vw,64px);line-height:1.13;letter-spacing:-.025em;margin:0 0 24px}.byline{font-size:14px;color:#d7dce2;line-height:1.8}.byline time{color:#aeb8c6}main{max-width:824px;margin:auto;padding:48px 24px 60px}article>p:first-child{font-size:22px;line-height:1.65}p{margin:0 0 23px}h2{font-family:Georgia,serif;font-size:30px;line-height:1.25;font-weight:400;margin:48px 0 21px;color:#132a40}.citations{font-size:12px;white-space:nowrap;margin-left:3px}.citations a{text-decoration:none}.sources{border-top:1px solid #d0d5da;margin-top:44px;padding-top:4px;font-size:14px;color:#515d68}.sources h2{font-size:25px;margin-top:30px}.sources p{overflow-wrap:anywhere;scroll-margin-top:20px}footer{border-top:1px solid #d7dce0;max-width:1160px;margin:auto;padding:24px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;gap:24px}footer a{white-space:nowrap}@media(max-width:760px){.hero{padding:34px 22px 40px}.brand{font-size:14px}nav{padding:18px 22px}h1{font-size:39px}main{padding:34px 22px}body{font-size:17px}article>p:first-child{font-size:20px}h2{font-size:27px}footer{flex-direction:column;gap:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{nav,.skip{display:none}.hero{background:white;color:black;padding:0}.eyebrow,.byline,.byline time{color:#333}main{padding:20px 0;max-width:none}h2{break-after:avoid}a{color:black}body{background:white;font-size:11pt}footer{display:none}}
+  
+    .subtitle{font-size:22px;color:#d7dce2;line-height:1.5;margin-bottom:28px}.feature-art{margin:0 auto 42px;max-width:632px}.feature-art img{display:block;width:100%;height:auto;border:1px solid #d7dce0}.feature-art figcaption{font-size:12px;line-height:1.6;color:var(--muted);margin-top:12px}.table-scroll{overflow-x:auto;margin:30px 0;max-width:100%}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6;min-width:610px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid #d0d5da;padding:14px 12px}th{background:#e9edf0;color:#172b3c}th:first-child,td:first-child{width:24%}th:last-child,td:last-child{width:25%}.source-list{padding-left:24px;font-size:14px;overflow-wrap:anywhere}.source-list li{margin-bottom:12px}.walkthrough{background:#eef0f1;border-left:3px solid #83909b;padding:24px;margin-top:30px}.walkthrough .cta{display:inline-block;font-weight:650;font-size:18px;margin-bottom:8px}.walkthrough>span{display:block;font-size:15px}.section-heading{scroll-margin-top:20px}@media(max-width:760px){.subtitle{font-size:19px}.feature-art{margin-bottom:30px}.walkthrough{padding:20px}}@media print{.table-scroll{overflow:visible}table{min-width:0}.feature-art{max-width:400px}.walkthrough{background:none}}
+</style>
+  <script defer src="/site-measurement.js" data-vercel="true"></script>
+</head><body>
+  <a href="#article" class="skip">Skip to article</a>
+  <nav aria-label="Main"><a class="brand" href="/">JUAN MARTINEZ</a><a href="/#research">More writing &rarr;</a></nav>
+  <header class="hero"><div class="hero-inner">
+    <p class="eyebrow">Bitcoin · Post-quantum preparation</p>
+    <h1>Bitcoin’s Post-Quantum Preparation</h1>
+    <p class="subtitle">What Bitcoin signatures protect, what developers are proposing, and what the evidence shows.</p>
+    <div class="byline">By Juan A. Martinez Diaz, MBA<br>Founder, Bounded Agentic Intelligence<br><time datetime="2026-12-06">December 6, 2026</time></div>
+  </div></header>
+  <main id="article"><article>
+    <figure class="feature-art"><img src="/insights/bitcoin-post-quantum-preparation/bitcoin-quantum.webp" width="1734" height="907" alt="A magnifying glass examines a silver Bitcoin medallion. The headline reads What the NSA warning means for Bitcoin."></figure>
+<p>On December 2, the NSA urged operators of U.S. national security
+systems to accelerate their transition to post-quantum cryptography. The
+advisory gave them a clear direction. It left the affected algorithms
+unspecified, and attention soon turned to Bitcoin.</p>
+<p>As of December 6, no public evidence shows that the discoveries
+behind the warning can recover a Bitcoin private key or forge a Bitcoin
+signature. Nine Bitcoin developers are moving forward with preparations.
+They intend to draft proposals by the end of January 2027 that would let
+people spend bitcoin without relying solely on today’s signature
+technology.</p>
+<h2 id="how-bitcoin-authorizes-spending">How Bitcoin authorizes
+spending</h2>
+<p>Think of a Bitcoin payment as a public instruction to spend coins.
+Your wallet uses a secret <strong>private key</strong> to sign that
+instruction. Other computers can use the corresponding <strong>public
+key</strong> to verify the signature without learning your secret. A
+valid signature is evidence that the person or system that signed had
+the authority required by that spending rule.</p>
+<p>Bitcoin uses two main signature systems. Older and many current
+transactions use <strong>ECDSA</strong>. <strong>Taproot</strong>
+introduced <strong>Schnorr</strong> signatures. Both rely on the same
+underlying mathematical curve, <strong>secp256k1</strong>. Under
+ordinary computing assumptions, going from the private key to the public
+key is easy and reversing that step is prohibitively difficult. A
+sufficiently capable, error-corrected quantum computer running a known
+method called Shor’s algorithm could change that. If it recovered a
+private key from a public one, it could make a signature the network
+would accept.</p>
+<p>Mining uses a different tool. A <strong>hash</strong> is a short
+digital fingerprint calculated from data. Bitcoin miners repeatedly
+calculate SHA-256-based hashes to find a block that meets the network’s
+proof-of-work target. Quantum computing can affect some kinds of hash
+searches, but the quantum method that threatens today’s signatures does
+not break SHA-256 by the same mechanism. The January work is about how
+coins are authorized for spending.</p>
+<p>Which coins could be exposed first? Some early Bitcoin outputs and
+Taproot outputs put a public key on the blockchain while the coins are
+still unspent. Some other common formats show only a fingerprint of the
+key until the owner spends. That can shorten the exposure window to the
+time a transaction is waiting for confirmation. If a revealed key is
+reused, coins still protected by it can remain exposed. Hiding a key for
+longer buys time. It does not make the underlying signature system
+quantum-resistant.</p>
+<h2 id="what-developers-plan-to-deliver-in-january">What developers plan
+to deliver in January</h2>
+<p>On December 3, nine Bitcoin developers, speaking as individuals, said
+they intend to draft proposals with three pieces:</p>
+<ol type="1">
+<li><strong>A new signature method.</strong> Specify how wallets could
+sign using mathematics designed to withstand known quantum attacks.</li>
+<li><strong>A way for Bitcoin to verify it.</strong> Integrate that
+signature into Bitcoin Script, the rules the network uses to decide
+whether a transaction is allowed to spend coins.</li>
+<li><strong>At least one new kind of output.</strong> Define a new way
+to receive and hold bitcoin so it can later be spent under those
+rules.</li>
+</ol>
+<p>January is a drafting milestone. The statement gave no activation
+date and did not name a final signature algorithm. Public review,
+implementation, testing and network adoption would follow. Wallets,
+exchanges and custodians would also need to support a new output before
+customers could use it at scale. A protocol upgrade alone would not move
+existing coins into the new format.</p>
+<p>Two existing Bitcoin Improvement Proposals show how much work is
+already underway. <strong>BIP 360</strong>, Pay-to-Merkle-Root, proposes
+a way to use Taproot-style spending rules without leaving a public key
+visible in the output itself. That addresses prolonged exposure. It does
+not add a post-quantum signature or, on its own, protect a key revealed
+while spending. <strong>BIP 361</strong> explores a phased migration and
+eventual restrictions on older signature rules. It raises a harder
+question: what happens to old coins whose owners cannot, or do not, move
+them? Both are drafts. The December statement did not commit the signers
+to either proposal.</p>
+<h2 id="what-the-disclosures-established">What the disclosures
+established</h2>
+<p>The NSA was asking operators of national security systems to speed up
+a migration. Its December 2 public advisory said AI companies had
+disclosed discoveries affecting some cryptography in use, while leaving
+the affected systems and methods unspecified. The same day, the NSA,
+CISA and the Office of the National Cyber Director assessed that the
+advances posed no immediate, widespread threat. Public warnings from
+tech executives brought RSA and elliptic-curve cryptography into the
+discussion. That put Bitcoin within the scope of public concern before
+anyone had shown that its specific signatures were affected.</p>
+<p>On December 5, OpenAI and Anthropic said they independently uncovered
+preexisting mathematical weaknesses while testing unreleased models.
+They said the findings did not affect NIST’s post-quantum standards,
+posed no immediate threat to the public, and were unrelated to
+Anthropic’s recent lattice papers. They withheld their methods. The nine
+developers also said they had no nonpublic information and knew of no
+concrete attacks. The claim that Bitcoin had already been broken ran
+ahead of the evidence available to verify it.</p>
+<p>CoinDesk reported that bitcoin rebounded from about $41,400 to
+$44,600 on December 5 as the clarification circulated. That was a
+partial recovery of roughly 8%. The price move shows how the market
+traded during the uncertainty. It cannot tell us who bought back or
+why.</p>
+<h2 id="what-to-look-for-in-the-proposals">What to look for in the
+proposals</h2>
+<p>I’m watching for a public design that answers three practical
+questions: How will a wallet sign? How will nodes verify the signature?
+How will holders move existing funds safely? The January proposals
+should give the public something concrete to evaluate. Until then, the
+evidence supports faster preparation and careful language about what has
+actually been demonstrated.</p>
+<h2 id="sources">Sources</h2>
+<ul class="source-list">
+<li><p><a
+href="https://www.juanmartinez.ai/insights/sentinel-quantum-preparation">Previous
+feature — Sentinel’s Roadmap for Post-Quantum Migration</a></p></li>
+<li><p><a
+href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">December
+2 NSA advisory</a> and <a
+href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">joint
+federal assessment</a></p></li>
+<li><p><a
+href="https://www.anthropic.com/news/joint-statement-cryptography">December
+5 OpenAI and Anthropic statement</a></p></li>
+<li><p><a
+href="https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166">December
+3 Bitcoin developers’ joint statement</a></p></li>
+<li><p><a
+href="https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki">BIP
+340 — Schnorr signatures</a> and <a
+href="https://developer.bitcoin.org/devguide/mining.html">Bitcoin
+developer guide — mining</a></p></li>
+<li><p><a
+href="https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki">BIP
+360 — Pay-to-Merkle-Root</a> and <a
+href="https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki">BIP
+361 — Post Quantum Migration and Legacy Signature Sunset</a></p></li>
+<li><p><a href="https://csrc.nist.gov/pubs/ir/8547/final">NIST’s
+post-quantum transition guidance</a></p></li>
+<li><p><a
+href="https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat">CoinDesk’s
+December 5 market report</a></p></li>
+</ul>
+  </article></main>
+  <footer><span>Juan A. Martinez Diaz, MBA</span><a href="/">JuanMartinez.ai</a></footer>
+</body></html>

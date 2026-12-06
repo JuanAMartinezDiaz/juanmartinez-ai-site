@@ -9,6 +9,7 @@ import '@fontsource/manrope/500.css';
 import '@fontsource/manrope/600.css';
 
 const articles = [
+  { title: 'Bitcoin’s Post-Quantum Preparation', type: 'New feature · Quantum preparation', href: '/insights/bitcoin-post-quantum-preparation', description: 'What Bitcoin signatures protect, what developers are proposing, and what the evidence shows.' },
   { title: 'Sentinel’s Roadmap for Post-Quantum Migration', type: 'New feature · Quantum preparation', href: '/insights/sentinel-quantum-preparation', description: 'How Sentinel’s product roadmap applies NIST’s crypto-agility guidance to ownership, authorized AI actions, and verification evidence.' },
   { title: 'When AI Can Edit Another Model, Who Approves the Repair?', type: 'New feature · From Principle to Proof', href: '/when-ai-can-edit-another-model-who-approves-the-repair/', description: 'The evidence behind Astra’s Qwen repair and the controls needed before accepting a model change.' },
   { title: 'An AI Agent Should Not Control Its Own Authority', type: 'New feature · From Principle to Proof', href: '/an-ai-agent-should-not-control-its-own-authority/', description: 'What NIST’s agent identity tenets mean for governance, control testing, and evidence.' },
@@ -54,7 +55,7 @@ export default function Homepage() {
           <h1 id="hero-title">The operating discipline<br className="desktop-break"/> behind accountable AI.</h1>
           <p className="hero-intro">My work brings operational leadership, independent risk oversight, and AI governance to the design of AI-enabled workflows. Through Sentinel, I examine where AI can improve performance and what evidence leaders need before expanding its authority.</p>
           <div className="hero-actions"><a className="button primary" href="#research">Read the research <Arrow/></a><a className="button secondary" href="/sentinel-case-study/">Review my portfolio <Arrow/></a></div>
-          <article className="latest-research"><p className="eyebrow">Latest research</p><h2><a href={articles[0].href}>{articles[0].title}</a></h2><time dateTime="2026-12-03">3 December 2026</time><p>{articles[0].description}</p><a className="text-link" href={articles[0].href}>Read the article <Arrow/></a></article>
+          <article className="latest-research"><p className="eyebrow">Latest research</p><h2><a href={articles[0].href}>{articles[0].title}</a></h2><time dateTime="2026-12-06">6 December 2026</time><p>{articles[0].description}</p><a className="text-link" href={articles[0].href}>Read the article <Arrow/></a></article>
         </div></div>
         <div className="identity-strip"><div><p>Juan A. Martinez Diaz, MBA</p><span>Former Wells Fargo Vice President · Retired U.S. Army Sergeant Major</span></div><span className="identity-principles">People / Operations / Accountability</span></div>
       </section>

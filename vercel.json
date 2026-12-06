@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/insights/bitcoin-post-quantum-preparation",
+      "destination": "/insights/bitcoin-post-quantum-preparation/index.html"
+    },
+    {
+      "source": "/insights/bitcoin-post-quantum-preparation/",
+      "destination": "/insights/bitcoin-post-quantum-preparation/index.html"
+    },
+    {
       "source": "/insights/sentinel-quantum-preparation",
       "destination": "/insights/sentinel-quantum-preparation/index.html"
     },
