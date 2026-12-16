@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/from-nist-guidance-to-a-usable-ai-risk-management-procedure",
+      "destination": "/from-nist-guidance-to-a-usable-ai-risk-management-procedure/index.html"
+    },
+    {
       "source": "/insights/bitcoin-post-quantum-preparation",
       "destination": "/insights/bitcoin-post-quantum-preparation/index.html"
     },
