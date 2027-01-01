@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/protecting-artificial-intelligence-execution-governance",
+      "destination": "/protecting-artificial-intelligence-execution-governance/index.html"
+    },
+    {
+      "source": "/protecting-artificial-intelligence-execution-governance/",
+      "destination": "/protecting-artificial-intelligence-execution-governance/index.html"
+    },
+    {
       "source": "/from-nist-guidance-to-a-usable-ai-risk-management-procedure",
       "destination": "/from-nist-guidance-to-a-usable-ai-risk-management-procedure/index.html"
     },
